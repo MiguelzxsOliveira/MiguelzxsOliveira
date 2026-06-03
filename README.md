@@ -1,4 +1,4 @@
-# Miguel Oliveira | Tech Lead & Software Engineer - Cafeh Contabilidade
+# Miguel Oliveira | Tech Lead & Software Engineer
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07bb80d7-005a-4e92-99a9-01f44c16d531" width="1000" height="200" alt="Re:Zero Panoramic Banner" />
@@ -54,14 +54,13 @@
 
 ## Sobre Mim
 
-> "Se você não tem memórias do seu passado, basta acumular novas memórias a partir de agora." — Re:Zero
+> "Se você não tem memórias do seu passado, basta acumular novas memórias a partir de agora."
 
-Sou um desenvolvedor apaixonado por transformar ideias complexas em código limpo, eficiente e com excelente experiência de usuário. Tenho forte afinidade com o desenvolvimento de sistemas robustos, arquitetura de software e soluções que facilitam a automação e processos do dia a dia.
+Sou um desenvolvedor apaixonado por transformar ideias complexas em código limpo. Tenho forte afinidade com o desenvolvimento de sistemas robustos, arquitetura de software e soluções que facilitam a automação e processos do dia a dia.
 
-* **Sistemas:** Desenvolvendo aplicações de alto impacto com foco em arquitetura limpa.
+* **Sistemas:** Desenvolvendo aplicações de alto impacto com foco em IA.
 * **Interfaces:** Especialista em layouts mobile-first, dinâmicos e responsivas.
 * **Mecânicas:** Projetando engines e sistemas complexos de backend e RPG.
-* **Áudio:** Movido de Jazz clássico a vertentes pesadas de Trap.
 
 ---
 
@@ -77,6 +76,6 @@ Sou um desenvolvedor apaixonado por transformar ideias complexas em código limp
 </p>
 
 <p align="right">
-  <sub>Layout baseado no estilo de Lugnica.</sub><br />
+  <sub>@contabilidadecafeh</sub><br />
   <sub>@oliveira.miggy</sub>
 </p>

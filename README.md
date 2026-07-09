@@ -30,9 +30,6 @@
   <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
 </p>
 
-
-
-
 <p align="center">
   <a href="https://github.com/MiguelzxsOliveira">
     <img src="https://img.shields.io/github/followers/MiguelzxsOliveira?label=Seguidores&style=for-the-badge&color=ffb3c1" alt="Seguidores" />
@@ -48,28 +45,12 @@
 
 ---
 
-## Sobre Mim
-
 > "Se você não tem memórias do seu passado, basta acumular novas memórias a partir de agora."
-
-Sou um desenvolvedor apaixonado por transformar ideias complexas em código limpo. Tenho forte afinidade com o desenvolvimento de sistemas robustos, arquitetura de software e soluções que facilitam a automação e processos do dia a dia.
 
 * **Sistemas:** Desenvolvendo aplicações de alto impacto com foco em IA.
 * **Interfaces:** Especialista em layouts mobile-first, dinâmicos e responsivas.
-* **Mecânicas:** Projetando engines e sistemas complexos de backend e RPG.
 
 ---
-
-## Como me encontrar
-
-<p align="left">
-  <a href="mailto:seu-email@provedor.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
 
 <p align="right">
   <sub>@contabilidadecafeh</sub><br />

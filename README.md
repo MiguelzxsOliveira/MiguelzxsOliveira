@@ -38,9 +38,6 @@
 
 > "Se você não tem memórias do seu passado, basta acumular novas memórias a partir de agora."
 
-* **Sistemas:** Desenvolvendo aplicações de alto impacto com foco em IA.
-* **Interfaces:** Especialista em layouts mobile-first, dinâmicos e responsivas.
-
 ---
 
 <p align="right">
